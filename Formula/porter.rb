@@ -5,25 +5,25 @@
 class Porter < Formula
   desc "Deploy your applications into your own cloud account"
   homepage "https://porter.run"
-  version "0.69.7"
+  version "0.69.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/porter-dev/releases/releases/download/v0.69.7/porter_0.69.7_darwin_amd64"
-      sha256 "2639bab143bc3277489b87de5ddb94e70e7a401353c69a820e756a80be749348"
+      url "https://github.com/porter-dev/releases/releases/download/v0.69.8/porter_0.69.8_darwin_amd64"
+      sha256 "4fba58ffdccfabb8ca7474b73f2642f42554cdda2e64687a6f3274840cd69f81"
 
       define_method(:install) do
-        bin.install "porter_0.69.7_darwin_amd64" => "porter"
+        bin.install "porter_0.69.8_darwin_amd64" => "porter"
         chmod 0755, bin/"porter"
         generate_completions_from_executable(bin/"porter", "completion")
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/porter-dev/releases/releases/download/v0.69.7/porter_0.69.7_darwin_arm64"
-      sha256 "a2e1652bab6e2548a5db2c76f82d4a0c2d2124e7ce4f5cc091d746edf94f1d65"
+      url "https://github.com/porter-dev/releases/releases/download/v0.69.8/porter_0.69.8_darwin_arm64"
+      sha256 "b56de50d6029e4cef58418bd029e6d94a94941f420d4c1a94c8db6e4d6975cdd"
 
       define_method(:install) do
-        bin.install "porter_0.69.7_darwin_arm64" => "porter"
+        bin.install "porter_0.69.8_darwin_arm64" => "porter"
         chmod 0755, bin/"porter"
         generate_completions_from_executable(bin/"porter", "completion")
       end
@@ -32,19 +32,19 @@ class Porter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/porter-dev/releases/releases/download/v0.69.7/porter_0.69.7_linux_amd64"
-      sha256 "14a871196b74baf22a41e80a6106132007aee0bbeb55cb054b44e9f5d1bddd2b"
+      url "https://github.com/porter-dev/releases/releases/download/v0.69.8/porter_0.69.8_linux_amd64"
+      sha256 "79a09f62a0fe6e1c9bb60fd1b0026f4f1ca4c877f0f50d04b7029f099fdbc9d6"
       define_method(:install) do
-        bin.install "porter_0.69.7_linux_amd64" => "porter"
+        bin.install "porter_0.69.8_linux_amd64" => "porter"
         chmod 0755, bin/"porter"
         generate_completions_from_executable(bin/"porter", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/porter-dev/releases/releases/download/v0.69.7/porter_0.69.7_linux_arm64"
-      sha256 "192d9dcc74c8a0c6560ea2954d296cb1fe9c100b6eb4004e5d8be678bf874717"
+      url "https://github.com/porter-dev/releases/releases/download/v0.69.8/porter_0.69.8_linux_arm64"
+      sha256 "ca1f2ba541676d31562de89df14a34c0a30a8d2fafa8bcd692f5e63bdc60b1a3"
       define_method(:install) do
-        bin.install "porter_0.69.7_linux_arm64" => "porter"
+        bin.install "porter_0.69.8_linux_arm64" => "porter"
         chmod 0755, bin/"porter"
         generate_completions_from_executable(bin/"porter", "completion")
       end
